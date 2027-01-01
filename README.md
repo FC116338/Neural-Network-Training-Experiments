@@ -1,52 +1,79 @@
-# Neural-Network-Training-Experiments
-Deep Learning experiments exploring neural network architectures, activation functions, optimization techniques, and classification performance using PyTorch.
+# Neural Network Training Experiments
+
+A collection of hands-on deep learning experiments exploring neural network architectures, activation functions, optimization strategies, regularization techniques, and model performance using **Python and PyTorch**.
 
 ## Overview
 
-This repository contains a collection of deep learning experiments conducted using PyTorch. The experiments explore neural network architectures, activation functions, optimization strategies, and classification performance.
+This repository contains practical laboratory exercises focused on understanding and evaluating different aspects of neural network training. Each lab explores specific concepts through implementation, experimentation, performance evaluation, and result analysis.
 
-## Objectives
+The experiments provide practical experience in building, training, and evaluating neural networks while investigating how different configurations and hyperparameters affect model performance.
 
-- Explore the impact of network depth and width on model performance.
-- Compare different activation functions.
-- Investigate the effects of batch size and learning rate.
-- Evaluate neural networks for a real-world classification task.
-- Compare MLP performance with Logistic Regression.
+## Laboratory Experiments
 
-## Experiments
+### Lab 01 – Neural Network Fundamentals
 
-| Experiment | Description |
-|---|---|
-| Network Architecture | Comparison of different depths and widths |
-| Activation Functions | Sigmoid, Tanh, ReLU, LeakyReLU, GELU |
-| Hyperparameter Tuning | Batch size and learning rate comparison |
-| Classification | MLP vs Logistic Regression |
+- Learning rate experiments and performance analysis
+- Polynomial regression
+- Logistic Regression and Neural Network comparison
+- Batch, Mini-batch, and Stochastic Gradient Descent
+- Training performance and loss analysis
+
+### Lab 02 – Neural Network Architecture and Optimization
+
+- Neural network depth and width experiments
+- Comparison of activation functions
+- Batch size and learning rate experiments
+- Breast cancer classification using Multi-Layer Perceptron (MLP)
+- Performance comparison between MLP and Logistic Regression
+
+### Lab 03 – Advanced Neural Network Training
+
+- Dropout and regularization experiments
+- Dataset size and model performance analysis
+- Learning rate scheduling techniques
+- Weight initialization methods
+- Training stability and performance evaluation
 
 ## Technologies and Tools
 
-- Python
-- PyTorch
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| PyTorch | Deep learning framework |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| Scikit-learn | Machine learning and evaluation |
+| Google Colab | Development and experimentation |
+| Jupyter Notebook | Interactive coding environment |
 
 ## Repository Structure
 
 ```text
 Neural-Network-Training-Experiments/
 │
-├── neural_network_experiments.ipynb
+├── Lab-01/
+│   └── neural_network_lab1.ipynb
+│
+├── Lab-02/
+│   └── neural_network_lab2.ipynb
+│
+├── Lab-03/
+│   └── neural_network_lab3.ipynb
+│
 └── README.md
 ```
 
-## Key Findings
+## Key Learning Outcomes
 
-- Network architecture influences classification performance.
-- Activation functions produce different learning behaviours.
-- Batch size and learning rate affect model accuracy and training time.
-- Both MLP and Logistic Regression achieved strong classification performance in the breast cancer experiment.
+- Understand the fundamentals of neural network architecture and training.
+- Explore the impact of hyperparameters on model performance.
+- Compare activation functions and optimization techniques.
+- Apply regularization techniques to neural networks.
+- Investigate different weight initialization methods.
+- Evaluate and compare machine learning models using performance metrics.
+- Develop practical experience with PyTorch and deep learning workflows.
 
 ## Author
 
-Computer Science Undergraduate Student
+**Computer Science Undergraduate Student**
+
